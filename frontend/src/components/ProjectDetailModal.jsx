@@ -28,18 +28,6 @@ const ProjectDetailModal = ({ project, isOpen, onClose, allProjects, currentInde
       possessionDate: '2026',
       year: '2026'
     },
-    '/Projects/Architecture/Maurya Heights/mh3.jpg': {
-      title: 'Morya Heights',
-      location: 'Nashik, India',
-      area: '5109.66 sq. m.',
-      siteArea: '1152 sq. m',
-      status: 'Completed',
-      projectType: 'Residential',
-      floors: 'G+7',
-      configuration: '2 BHK',
-      possessionDate: '2024',
-      year: '2024'
-    },
     '/Projects/Architecture/Triplet Bungalow/tb1.jpg': {
       title: 'Triplet Bungalow',
       location: 'Munich, Germany',
@@ -266,12 +254,6 @@ const ProjectDetailModal = ({ project, isOpen, onClose, allProjects, currentInde
         '/Projects/Architecture/Town House/VILLA CAM 1.jpg',
         '/Projects/Architecture/Town House/villa cam 2.jpg',
       
-      ],
-      // Maurya Heights
-      '/Projects/Architecture/Maurya Heights/mh3.jpg': [
-        '/Projects/Architecture/Maurya Heights/mh3.jpg',
-        '/Projects/Architecture/Maurya Heights/mh2.jpg',
-        '/Projects/Architecture/Maurya Heights/mh4.jpg',
       ],
       // Triplet Bungalow
       '/Projects/Architecture/Triplet Bungalow/tb1.jpg': [

@@ -149,7 +149,6 @@ const ConsultingServicesPage = () => {
     "/Client/Picture25.png",
     "/Client/Picture26.png",
     "/Client/Picture27.png",
-    "/Client/Picture28.png",
     "/Client/Picture29.png",
     "/Client/Picture30.png",
     "/Client/chaline.jpg",
@@ -181,7 +180,6 @@ const ConsultingServicesPage = () => {
         images: [
           "/Projects/Architecture/Pooja Niwas/pooja.png",
           "/Projects/Architecture/Triplet Bungalow/tb1.jpg",
-          "/Projects/Architecture/Maurya Heights/mh3.jpg",
           "/Projects/Architecture/Town House/VILLA CAM 1.jpg"
         ],
         category: "Architecture",
