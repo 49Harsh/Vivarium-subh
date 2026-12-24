@@ -63,6 +63,7 @@ const Contact = () => {
            <h2 className="text-2xl sm:text-3xl font-bold text-gradient mb-6 sm:mb-8 lg:mb-10 font-playfair text-center">Connect With Us</h2>
 
             <div className="space-y-8 sm:space-y-10">
+              {/* Head Office Address */}
               <div className="flex items-start stagger-container">
                 <div className="w-12 h-12 sm:w-14 sm:h-14 gradient-primary rounded-full flex items-center justify-center mr-4 sm:mr-6 shrink-0 stagger-item">
                   <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 sm:h-6 sm:w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -71,11 +72,30 @@ const Contact = () => {
                   </svg>
                 </div>
                 <div className="stagger-item">
-                  <h3 className="text-lg sm:text-xl font-semibold text-[#B3BD31] mb-2">Office Address</h3>
+                  <h3 className="text-lg sm:text-xl font-semibold text-[#B3BD31] mb-2">Head Office</h3>
+                  <p className="text-gray-700 text-sm sm:text-base leading-relaxed">
+                    Vivarium Design Studio Pvt Ltd<br />
+                    Office No. 315, Thapar Complex, Sector 15,<br />
+                    Plot No. 51, CBD Belapur,<br />
+                    Navi Mumbai - 400614
+                  </p>
+                </div>
+              </div>
+
+              {/* Branch Office Address */}
+              <div className="flex items-start stagger-container">
+                <div className="w-12 h-12 sm:w-14 sm:h-14 gradient-primary rounded-full flex items-center justify-center mr-4 sm:mr-6 shrink-0 stagger-item">
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 sm:h-6 sm:w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                  </svg>
+                </div>
+                <div className="stagger-item">
+                  <h3 className="text-lg sm:text-xl font-semibold text-[#B3BD31] mb-2">Branch Office</h3>
                   <p className="text-gray-700 text-sm sm:text-base leading-relaxed">
                     Vivarium Design Studio Pvt Ltd<br />
                     Office No: D-6064, Bima Complex, 6th Floor,<br />
-                    Plot No 119, Kalamboli, Navi Mumbai - 410218
+                    Plot No 119, Kalamboli,<br />
+                    Navi Mumbai - 410218
                   </p>
                 </div>
               </div>
@@ -220,22 +240,23 @@ const Contact = () => {
       <section className="py-12 sm:py-16 md:py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12 sm:mb-16 md:mb-20 reveal">
-            <h2 className="text-2xl sm:text-3xl font-bold text-gradient mb-6 sm:mb-8 lg:mb-10 font-playfair text-center">Our Location</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-gradient mb-6 sm:mb-8 lg:mb-10 font-playfair text-center">Our Locations</h2>
+            <p className="text-center text-gray-600 mb-6">Head Office - CBD Belapur</p>
             <div className="h-64 sm:h-80 md:h-96 bg-gray-200 rounded-xl overflow-hidden shadow-md">
               <iframe
-                src="https://maps.google.com/maps?q=19.026704,73.1066178&z=17&output=embed"
+                src="https://maps.google.com/maps?q=Thapar+Complex+CBD+Belapur+Navi+Mumbai&t=&z=17&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Vivarium Design Studio - Office No. 5, Sai Rama, Kharghar"
+                title="Vivarium Design Studio - Head Office, CBD Belapur"
               ></iframe>
             </div>
             <div className="mt-4 sm:mt-6 text-center">
               <a
-                href="https://www.google.com/maps/place/Vivarium+Design+Studio+Private+Limited/@19.026704,73.1066178,912m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3be7c3cfcc5628cd:0x9cd6b5ec35e77aa1!8m2!3d19.026704!4d73.1066178!16s%2Fg%2F11x7qlrzb3!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+                href="https://maps.app.goo.gl/LVuERmCit8feRpW47"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-4 sm:px-6 py-2 sm:py-3 bg-[#B3BD31] text-white font-semibold rounded-lg hover:bg-[#9da728] transition-colors duration-300 shadow-md text-sm sm:text-base"
